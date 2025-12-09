@@ -259,8 +259,4 @@ npm run build
 The optimized production build will be in the `build/` directory.
 
 
-## 📝 License
-
-This project is licensed under the ISC License.
-
-**Happy Coding! 🚀**
+ 
